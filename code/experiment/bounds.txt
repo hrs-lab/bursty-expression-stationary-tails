@@ -15,7 +15,7 @@ tau
 20      -5.494048  1.534327 -5.873398 -1.796005
 Matched-rate enrichment gaps for m=5 by QC rule, percentage points
 dataset                      1         2         3         4
-sample                                                     ​
+sample
 100% overlap          3.658474  4.025337  3.711089  3.086725
 fitted cyto           3.948158  4.275686  3.702129  3.255676
 incl. empty           9.736576  4.529068  4.082618  3.485303
