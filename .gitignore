@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+code/experiment/cache/
+code/experiment/gal10_pairs.csv
+code/experiment/npas4_cells.csv
+code/experiment/*.pdf
+code/verification/topology.csv
+code/verification/crossover.pdf
+code/verification/occupancy.pdf
+code/verification/reset.pdf
+.DS_Store
