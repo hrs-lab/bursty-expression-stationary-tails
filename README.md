@@ -46,10 +46,9 @@ The full analysis downloads the public source archives, verifies their SHA-256 d
 - `mouse_primary.csv`: corresponding counts, differences, cell-bootstrap intervals, and two-sided Fisher exact p-values for the mouse Npas4 snapshots.
 - `field_totals.csv`: one row per imaging field; sums of $Y$, $Y^2$, marker-positive cells, $Y\ge5$ cells, and boundary cells with $Y=5$ and marker zero.
 - `bounds.csv`: primary-selection rows for the observable moment bound at $m=5$ and $m=10$; `bounds.py` regenerates the complete grid.
-- `thresholds.csv`: marker-enrichment sensitivity scans over cytoplasmic thresholds and nuclear-intensity cutoffs for the yeast data.
+- `thresholds.csv`: marker-enrichment sensitivity scan over count thresholds at the primary nuclear-intensity cutoff 3 for the yeast data; `analyze.py` regenerates the full cutoff grid.
 - `predict.csv`: leave-one-data-set-out marginal count checks at thresholds 5, 8, and 10.
 - `qc_sensitivity.csv`: primary effect under alternative cell-selection rules.
-- `gal10_primary.csv`: high- and low-group cell counts and marker-positive counts for each yeast data set, the difference between high-group and full-sample positive fractions, and field-bootstrap percentile intervals.
 - `standardized.csv`: within-field and within-field-plus-area standardized differences.
 - `flux.csv`: supplementary marker-readiness flux diagnostic.
 - `audit.csv`: normalization constants and checks against released marginal counts and reported peak values.
