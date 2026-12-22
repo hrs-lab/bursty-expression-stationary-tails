@@ -1,0 +1,9 @@
+rep,standardization,strata,contrast
+1,field,20,0.042745289126
+1,field+area_bin,60,0.028917057163
+2,field,30,0.044480237476
+2,field+area_bin,90,0.035990247
+3,field,35,0.043268485601
+3,field+area_bin,105,0.034443487953
+4,field,50,0.037619317311
+4,field+area_bin,149,0.026618124662

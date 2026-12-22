@@ -1,0 +1,2 @@
+Independent-switch cutoff checks: 270
+Maximum absolute moment or unnormalized flux residual: 1.9984014443252818e-15

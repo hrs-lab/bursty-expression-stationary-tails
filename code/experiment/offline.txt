@@ -1,0 +1,11 @@
+Yeast percentage points. Each gap is the observed effect minus the matched upper bound.
+Set 1   effect 4.57   bound 0.51   gap 4.06 [1.99, 6.28]
+Set 2   effect 4.61   bound 0.28   gap 4.33 [3.11, 5.52]
+Set 3   effect 4.31   bound 0.44   gap 3.87 [2.12, 5.49]
+Set 4   effect 4.04   bound 0.97   gap 3.07 [0.29, 5.39]
+All sets   effect 4.47 [3.74, 5.20]
+Npas4    0 min   effect 9.63 pp   Fisher p = 3.34592e-06
+Npas4    5 min   effect 10.83 pp   Fisher p = 9.90616e-06
+Npas4   15 min   effect 4.68 pp   Fisher p = 0.0213371
+Npas4   25 min   effect 1.40 pp   Fisher p = 0.0909091
+Aggregate checks passed.

@@ -1,0 +1,5 @@
+dataset,calibration,G1_masks,published_counts,derived_counts,equal_nonempty_histogram,reported_nonzero_peaks,peak_matches,reported_G1,positive_nuclear
+1,15997.189,824,692,692,True,766,764,766,768
+2,15951.3317,2125,2133,2133,True,2111,2098,2111,2111
+3,15396.4648,1505,1439,1439,True,1495,1491,1495,1497
+4,13689.0245,914,940,940,True,904,899,904,905
