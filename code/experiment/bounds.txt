@@ -1,0 +1,25 @@
+ dataset  sample  m  tau     mean  variance     Fano        u  n_high  boundary_negative  enrichment    upper      gap      cov  cov_upper  cov_gap  enrichment_lo  enrichment_hi   gap_lo   gap_hi  cov_gap_lo  cov_gap_hi  finite_resamples
+       1 primary  5    3 4.111621  6.432495 1.564467 0.129446   255.0                2.0    0.045674 0.005076 0.040597 0.120652   0.012865 0.107787       0.027882       0.065496 0.019903 0.062843    0.059493    0.162598           10000.0
+       2 primary  5    3 3.895578  5.818611 1.493645 0.127535   672.0                3.0    0.046148 0.002847 0.043302 0.121513   0.009648 0.111865       0.035483       0.056662 0.031078 0.055161    0.086229    0.138324           10000.0
+       3 primary  5    3 3.687017  5.258301 1.426167 0.125598   428.0                3.0    0.043114 0.004402 0.038712 0.102027   0.016889 0.085138       0.028561       0.057019 0.021208 0.054928    0.047153    0.123556           10000.0
+       4 primary  5    3 3.701055  5.553070 1.500402 0.135151   279.0                4.0    0.040427 0.009688 0.030738 0.096677   0.023291 0.073386       0.020338       0.060109 0.002861 0.053883    0.036234    0.114127           10000.0
+Matched-rate enrichment gaps for m=5 by intensity cutoff, percentage points
+dataset         1         2         3         4
+tau                                            
+2        2.989400  3.379101  3.325445  2.061105
+3        4.059736  4.330163  3.871234  3.073834
+4        3.852691  5.174031  3.647838  3.653277
+6        3.985809  5.179601  3.280129  4.549789
+10       4.913514  6.547157  2.072006  5.368282
+15       1.435643  7.071103  0.370578  1.347005
+20      -5.494048  1.534327 -5.873398 -1.796005
+Matched-rate enrichment gaps for m=5 by QC rule, percentage points
+dataset                      1         2         3         4
+sample                                                     ​
+100% overlap          3.658474  4.025337  3.711089  3.086725
+fitted cyto           3.948158  4.275686  3.702129  3.255676
+incl. empty           9.736576  4.529068  4.082618  3.485303
+primary               4.059736  4.330163  3.871234  3.073834
+require nuclear spot  3.625841  4.077934  3.799681  2.535914
+ dataset  sample  m  tau     mean  variance     Fano        u  n_high  boundary_negative  enrichment  upper       gap      cov  cov_upper  cov_gap  enrichment_lo  enrichment_hi    gap_lo  gap_hi  cov_gap_lo  cov_gap_hi  finite_resamples
+       3 primary 10    3 3.687017  5.258301 1.426167 0.125598    13.0                0.0   -0.012781    0.0 -0.012781 0.102027   0.016889 0.085138      -0.156618        0.07132 -0.156618 0.07132    0.047153    0.123556           10000.0
